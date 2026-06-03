@@ -7,5 +7,13 @@
 		"description": "A Cortex plugin for alt",
 		"coverImageUrl": "",
 		"repo": "furqas/jorge"
+	},
+	{
+		"id": "users-furqas-projects-personal",
+		"name": "Personal Project Inbox",
+		"author": "l-furquim",
+		"description": "Capture project notes, create daily project logs, and open a lightweight project dashboard.",
+		"coverImageUrl": "",
+		"repo": "l-furquim/cortex-plugin"
 	}
 ]
